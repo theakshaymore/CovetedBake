@@ -1,57 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hero Banner</title>
     <link rel="stylesheet" href="style.css" />
-</head>
+  </head>
 
-<body>
+  <body>
     <header class="header">
-        <div class="logo">
-            <img src="img/logo/logo_transparent.png" alt="Brand Logo" />
-        </div>
+      <div class="logo">
+        <img src="img/logo/logo_transparent.png" alt="Brand Logo" />
+      </div>
     </header>
     <section class="hero">
-        <div class="hero-content">
-            <h1>Luxury <span class="gradient-hero">That</span> Melts</h1>
-            <p>A truly artisanal cookie, crafted in small batches to deliver an experience of pure, melting indulgence.
-            </p>
-            <button class="cta-btn">TASTE THE LUXURY</button>
-        </div>
+      <div class="hero-content">
+        <h1>Luxury <span class="gradient-hero">That</span> Melts</h1>
+        <p>
+          A truly artisanal cookie, crafted in small batches to deliver an
+          experience of pure, melting indulgence.
+        </p>
+        <button class="cta-btn">TASTE THE LUXURY</button>
+      </div>
     </section>
     <section class="carousel-section">
-        <div class="carousel-heading">
-            <h2>Our Hero Products</h2>
-            <p>Currently, We are focusing on only one cookie — because perfection cannot be rushed. Every batch is crafted with care, delivering an unparalleled experience. By dedicating ourselves to a single product, we ensure every bite is a moment of joy. Your delight is our highest priority.</p>
+      <div class="carousel-heading">
+        <h2>Our Hero Products</h2>
+        <p>
+          Currently, We are focusing on only one cookie — because perfection
+          cannot be rushed. Every batch is crafted with care, delivering an
+          unparalleled experience. By dedicating ourselves to a single product,
+          we ensure every bite is a moment of joy. Your delight is our highest
+          priority.
+        </p>
+      </div>
+
+      <div class="carousel-container">
+        <div class="carousel">
+          <div class="carousel-item">
+            <img src="img/products/product1.png" alt="Cookie 1" />
+            <p class="product-label">Classic Butter Melt</p>
+          </div>
+          <div class="carousel-item">
+            <img src="img/products/product2.png" alt="Cookie 2" />
+            <p class="product-label">Almond Gold Crunch</p>
+          </div>
+          <div class="carousel-item">
+            <img src="img/products/product3.png" alt="Cookie 3" />
+            <p class="product-label">Velvet Cocoa Bliss</p>
+          </div>
         </div>
 
-        <div class="carousel-container">
-            <div class="carousel">
-                <div class="carousel-item">
-                    <img src="img/products/product1.png" alt="Cookie 1" />
-                    <p class="product-label">Classic Butter Melt</p>
-                </div>
-                <div class="carousel-item">
-                    <img src="img/products/product2.png" alt="Cookie 2" />
-                    <p class="product-label">Almond Gold Crunch</p>
-                </div>
-                <div class="carousel-item">
-                    <img src="img/products/product3.png" alt="Cookie 3" />
-                    <p class="product-label">Velvet Cocoa Bliss</p>
-                </div>
-            </div>
-<!-- 
-            <button class="carousel-btn prev">&#10094;</button>
-            <button class="carousel-btn next">&#10095;</button> -->
-        </div>
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+      </div>
     </section>
 
     <footer class="footer">
-        <div class="footer-container">
-            <!-- <div class="footer-brand">
+      <div class="footer-container">
+        <!-- <div class="footer-brand">
                 <img src="img/logo/logo.png" alt="Brand Logo" />
                 <p>Luxury Cookies crafted with passion and care, delivering a golden bite every time.</p>
             </div>
@@ -66,19 +73,19 @@
                 </ul>
             </div> -->
 
-            <div class="footer-social">
-                <h4>Conact Us</h4>
-                <div class="social-icons">
-                    <!-- <a href="#"><img src="img/icons/facebook.svg" alt="Facebook"></a> -->
-                    <a href="#"><img src="img/icons/instagram.svg" alt="Instagram"></a>
-                    <!-- <a href="#"><img src="img/icons/linkedin.svg" alt="LinkedIn"></a> -->
-                </div>
-            </div>
+        <div class="footer-social">
+          <h4>Conact Us</h4>
+          <div class="social-icons">
+            <!-- <a href="#"><img src="img/icons/facebook.svg" alt="Facebook"></a> -->
+            <a href="#" aria-label="Instagram — follow us">
+              <img src="img/icons/instagram.svg" alt="Instagram icon" />
+            </a>
+            <!-- <a href="#"><img src="img/icons/linkedin.svg" alt="LinkedIn"></a> -->
+          </div>
         </div>
-        <!-- Script -->
-        <script src="script.js"></script>
-
-
-</body>
-
+      </div>
+    </footer>
+    <!-- Script -->
+    <script src="script.js"></script>
+  </body>
 </html>
